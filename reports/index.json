@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261206-231201-dx4l",
+      "title": "Namí San",
+      "commanders": [
+        "Namí San"
+      ],
+      "guild": {
+        "id": "BFF22E17-C2DC-435B-BCEE-0204496FD486",
+        "name": "Eye Of Tyria",
+        "tag": "EYE"
+      },
+      "dateStart": "2026-12-07T04:12:01.000Z",
+      "dateEnd": "2026-12-07T04:55:30.079Z",
+      "dateLabel": "12/6/2026, 11:12:01 PM - 12/6/2026, 11:55:30 PM",
+      "url": "https://caellumcier.github.io/CCierGW2Logs/?report=20261206-231201-dx4l",
+      "publishedBy": "caellumcier",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 36,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 42
+      }
+    },
     {
       "id": "20261127-211552-7erh",
       "title": "P L A T I N U M",
