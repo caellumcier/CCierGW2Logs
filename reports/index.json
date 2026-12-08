@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261207-221046-ix7l",
+      "title": "H U R R Í C A N E",
+      "commanders": [
+        "H U R R Í C A N E"
+      ],
+      "guild": {
+        "id": "BFF22E17-C2DC-435B-BCEE-0204496FD486",
+        "name": "Eye Of Tyria",
+        "tag": "EYE"
+      },
+      "dateStart": "2026-12-08T03:10:46.000Z",
+      "dateEnd": "2026-12-08T04:54:32.301Z",
+      "dateLabel": "12/7/2026, 10:10:46 PM - 12/7/2026, 11:54:32 PM",
+      "url": "https://caellumcier.github.io/CCierGW2Logs/?report=20261207-221046-ix7l",
+      "publishedBy": "caellumcier",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 28,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 2,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 24,
+        "avgEnemySize": 45
+      }
+    },
+    {
       "id": "20261206-231201-dx4l",
       "title": "Namí San",
       "commanders": [
