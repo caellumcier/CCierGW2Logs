@@ -9,6 +9,46 @@
   },
   "entries": [
     {
+      "id": "20261218-210839-a5qa",
+      "title": "Boromir The Boldl, D A N T E S Ínferno",
+      "commanders": [
+        "Boromir The Boldl",
+        "D A N T E S Ínferno"
+      ],
+      "guild": {
+        "id": "BFF22E17-C2DC-435B-BCEE-0204496FD486",
+        "name": "Eye Of Tyria",
+        "tag": "EYE"
+      },
+      "dateStart": "2026-12-19T02:08:39.000Z",
+      "dateEnd": "2026-12-19T03:14:15.587Z",
+      "dateLabel": "12/18/2026, 9:08:39 PM - 12/18/2026, 10:14:15 PM",
+      "url": "https://caellumcier.github.io/CCierGW2Logs/?report=20261218-210839-a5qa",
+      "publishedBy": "caellumcier",
+      "summary": {
+        "borderlandsPct": 0.6222222222222222,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 25,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 17,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 3,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 29,
+        "avgEnemySize": 28
+      }
+    },
+    {
       "id": "20261207-221046-ix7l",
       "title": "H U R R Í C A N E",
       "commanders": [
