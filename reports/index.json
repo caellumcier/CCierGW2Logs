@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261223-212041-5vdt",
+      "title": "Dantes Ínferno",
+      "commanders": [
+        "Dantes Ínferno"
+      ],
+      "guild": {
+        "id": "BFF22E17-C2DC-435B-BCEE-0204496FD486",
+        "name": "Eye Of Tyria",
+        "tag": "EYE"
+      },
+      "dateStart": "2026-12-24T02:20:41.000Z",
+      "dateEnd": "2026-12-24T03:41:27.477Z",
+      "dateLabel": "12/23/2026, 9:20:41 PM - 12/23/2026, 10:41:27 PM",
+      "url": "https://caellumcier.github.io/CCierGW2Logs/?report=20261223-212041-5vdt",
+      "publishedBy": "caellumcier",
+      "summary": {
+        "borderlandsPct": 0.34615384615384615,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 17,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 9,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 41
+      }
+    },
+    {
       "id": "20261223-212041-m07s",
       "title": "Dantes Ínferno",
       "commanders": [
